@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\CommonTestUtilities\CommonTestUtilities.csproj"/>
+    <ProjectReference Include="..\..\src\BarberBoss.Application\BarberBoss.Application.csproj"/>
+    <ProjectReference Include="..\..\src\BarberBoss.Communication\BarberBoss.Communication.csproj"/>
+    <ProjectReference Include="..\..\src\BarberBoss.Exception\BarberBoss.Exception.csproj"/>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Shouldly" Version="4.3.0"/>
+    <PackageReference Include="xunit" Version="2.9.3"/>
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2"/>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1"/>
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.3"/>
+    <PackageReference Include="coverlet.collector" Version="6.0.4"/>
+  </ItemGroup>
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+</Project>
